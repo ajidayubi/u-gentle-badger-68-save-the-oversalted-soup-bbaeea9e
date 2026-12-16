@@ -43,6 +43,8 @@ def check(plan: str) -> None:
         assert token in plan, token
     # No brands and no links.
     assert "http" not in plan and "www." not in plan
+    # The removed soup is saved, not thrown away: least waste.
+    assert "nothing wasted" in plan and "salty stock" in plan
 
 
 def main() -> None:
